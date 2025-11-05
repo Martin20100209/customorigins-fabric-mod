@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "customorigins",
+  "version": "1.0.0",
+  "name": "Custom Origins Mod",
+  "description": "A Fabric mod that automatically assigns custom origins to specific players and modifies Warden loot tables. Compatible with Origins mod for Minecraft 1.21.1",
+  "authors": [
+    "CustomOriginsMod"
+  ],
+  "contact": {
+    "homepage": "https://github.com/customorigins/customorigins-mod",
+    "sources": "https://github.com/customorigins/customorigins-mod"
+  },
+  "license": "MIT",
+  "icon": "assets/customorigins/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.customorigins.mod.CustomOriginsMod"
+    ]
+  },
+  "mixins": [
+    "customorigins.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "origins": ">=1.13.0",
+    "apoli": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [ "library" ],
+      "parent": {
+        "id": "origins",
+        "name": "Origins",
+        "badges": [ "library" ]
+      }
+    }
+  }
+}
